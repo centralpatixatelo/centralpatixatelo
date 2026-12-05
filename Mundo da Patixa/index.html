@@ -496,7 +496,7 @@
 
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="https://harmonious-kelpie-1133a8.netlify.app/#inicio">
+      <a class="brand" href="#inicio">
         <span class="brand-crown">👑</span>
         <span>
           <span class="brand-name">Central Patixa Teló</span>
@@ -505,11 +505,11 @@
       </a>
 
       <nav class="main-nav">
-        <a href="https://harmonious-kelpie-1133a8.netlify.app/#inicio">Início</a>
-        <a href="https://harmonious-kelpie-1133a8.netlify.app/#audios">Áudios</a>
-        <a href="https://harmonious-kelpie-1133a8.netlify.app/#videos">Vídeos</a>
-        <a href="https://harmonious-kelpie-1133a8.netlify.app/#galeria">Galeria</a>
-        <a href="https://harmonious-kelpie-1133a8.netlify.app/#sobre">Sobre</a>
+        <a href="#inicio">Início</a>
+        <a href="#audios">Áudios</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
       </nav>
 
       <div class="social-row">
@@ -530,14 +530,14 @@
             Bem-vindo ao <strong>Mundo Da Patixa!</strong> Um cantinho para celebrar a Rainha do Amazonas com fotos, memes e áudios inesquecíveis.
           </p>
           <div class="hero-actions">
-            <a class="btn-gold" href="https://harmonious-kelpie-1133a8.netlify.app/#audios">▶ Ouvir Patixa Áudios</a>
-            <a class="link-light" href="https://harmonious-kelpie-1133a8.netlify.app/#galeria">Ver galeria →</a>
+            <a class="btn-gold" href="#audios">▶ Ouvir Patixa Áudios</a>
+            <a class="link-light" href="#galeria">Ver galeria →</a>
           </div>
         </div>
 
         <div class="hero-polaroid">
-          <img src="hero.jpg" alt="Patixa Teló com óculos espelhados, viseira laranja e blusa verde de crochê" onerror="marcarFotoErro(this)" />
-          <div class="img-fallback">Foto não encontrada: hero.jpg</div>
+          <img src="perfil.jpg (2).jpg" alt="Patixa Teló no destaque da Central Patixa Teló" onerror="marcarFotoErro(this)" />
+          <div class="img-fallback">Foto não encontrada: perfil.jpg (2).jpg</div>
           <div class="polaroid-meta">
             <span>01 / ACERVO DA CENTRAL</span>
             <span>MANAUS • AM</span>
@@ -553,7 +553,7 @@
     <div class="strip-bar">
       <span>A RAINHA DO AMAZONAS</span>
       <span>MANAUS, AMAZONAS</span>
-      <span>ÁUDIOS EM MP3 GRÁTIS</span>
+      <span>ÁUDIOS GRÁTIS PARA OUVIR E BAIXAR</span>
     </div>
 
     <section class="block">
@@ -564,17 +564,17 @@
           <p class="block-sub">
             Este é o espaço oficial do fã-clube <strong>Central Patixa Teló</strong>. De Manaus, Amazonas, para quem adora a Patixa: aqui estão as fotos da Rainha e os áudios numerados para ouvir, baixar e compartilhar.
           </p>
-          <a class="btn-gold" href="https://harmonious-kelpie-1133a8.netlify.app/#sobre">Sobre a Rainha</a>
+          <a class="btn-gold" href="#sobre">Sobre a Rainha</a>
         </div>
 
         <div class="world-photos">
           <div>
-            <img src="destaque-1.jpg" alt="Patixa ao ar livre, de óculos e com um copo na mão" onerror="marcarFotoErro(this)" />
-            <div class="img-fallback">Foto não encontrada: destaque-1.jpg</div>
+            <img src="foto1.jpg.jpg" alt="Foto 1 da Rainha Patixa Teló" onerror="marcarFotoErro(this)" />
+            <div class="img-fallback">Foto não encontrada: foto1.jpg.jpg</div>
           </div>
           <div>
-            <img src="destaque-2.jpg" alt="Patixa no palco com um figurino verde e brilhante" onerror="marcarFotoErro(this)" />
-            <div class="img-fallback">Foto não encontrada: destaque-2.jpg</div>
+            <img src="foto2.jpg.jpg" alt="Foto 2 da Rainha Patixa Teló" onerror="marcarFotoErro(this)" />
+            <div class="img-fallback">Foto não encontrada: foto2.jpg.jpg</div>
           </div>
         </div>
       </div>
@@ -584,14 +584,14 @@
       <div class="eyebrow">ACERVO SONORO</div>
       <h2 class="block-title">PATIXA ÁUDIOS</h2>
       <p class="block-sub">
-        Áudios em MP3 grátis para ouvir e baixar. O acervo também inclui arquivos em outros formatos como AAC.
+        Áudios para ouvir e baixar diretamente da pasta do acervo.
       </p>
 
       <input
         type="text"
         id="buscaAudio"
         class="search-input"
-        placeholder="Buscar áudio (ex.: 01 ou MP3)"
+        placeholder="Buscar áudio (ex.: 01, MPEG, AAC ou OGG)"
         oninput="renderAudios()"
       />
       <div id="statusAudio" class="status-msg"></div>
@@ -603,17 +603,41 @@
       <div class="eyebrow">ACERVO EM MP4</div>
       <h2 class="block-title">Vídeos</h2>
       <p class="block-sub">
-        Assista aos vídeos da Central Patixa Teló diretamente na página. Adicione quantos vídeos quiser na pasta.
+        Assista aos vídeos da pasta diretamente na página.
       </p>
 
       <div id="listaVideos" class="video-grid">
         <div class="video-card">
-          <video controls preload="metadata" src="video-01.mp4"></video>
-          <strong>MP4 — 01</strong>
+          <video controls preload="metadata" src="ÁUDIO PATIXA (1).mp4"></video>
+          <strong>ÁUDIO PATIXA (1).mp4</strong>
         </div>
         <div class="video-card">
-          <video controls preload="metadata" src="video-02.mp4"></video>
-          <strong>MP4 — 02</strong>
+          <video controls preload="metadata" src="ÁUDIO PATIXA (2).mp4"></video>
+          <strong>ÁUDIO PATIXA (2).mp4</strong>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" src="ÁUDIO PATIXA (3).mp4"></video>
+          <strong>ÁUDIO PATIXA (3).mp4</strong>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" src="ÁUDIO PATIXA (4).mp4"></video>
+          <strong>ÁUDIO PATIXA (4).mp4</strong>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" src="ÁUDIO PATIXA (5).mp4"></video>
+          <strong>ÁUDIO PATIXA (5).mp4</strong>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" src="ÁUDIO PATIXA (6).mp4"></video>
+          <strong>ÁUDIO PATIXA (6).mp4</strong>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" src="ÁUDIO PATIXA (7).mp4"></video>
+          <strong>ÁUDIO PATIXA (7).mp4</strong>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" src="ÁUDIO PATIXA (8).mp4"></video>
+          <strong>ÁUDIO PATIXA (8).mp4</strong>
         </div>
       </div>
     </section>
@@ -640,29 +664,84 @@
 
   <footer class="wrap">
     <span>Central Patixa Teló · @centralpatixatelo</span>
-    <a href="https://harmonious-kelpie-1133a8.netlify.app/#inicio" style="color: var(--coral-dark); font-weight: 700; text-decoration: none;">Voltar ao topo</a>
+    <a href="#inicio" style="color: var(--coral-dark); font-weight: 700; text-decoration: none;">Voltar ao topo</a>
   </footer>
 
   <script>
-    // GALERIA SEM LIMITE: adicione ou remova quantas fotos quiser aqui.
-    // Coloque o nome exato de cada foto salva na mesma pasta do index.html.
     const GALERIA = [
-      { numero: "01", legenda: "Ao ar livre", arquivo: "galeria-01.jpg", alt: "Patixa posa ao ar livre sob um céu azul" },
-      { numero: "02", legenda: "De rosa", arquivo: "galeria-02.jpg", alt: "Patixa posa com um vestido rosa e uma bolsa" },
-      { numero: "03", legenda: "No palco", arquivo: "galeria-03.jpg", alt: "Patixa se apresenta com traje verde em um palco iluminado" }
+      { numero: "01", legenda: "Foto 3", arquivo: "foto3.jpg.jpg", alt: "Foto 3 da Rainha Patixa Teló" },
+      { numero: "02", legenda: "Foto 4", arquivo: "foto 4.jpg.jpg", alt: "Foto 4 da Rainha Patixa Teló" },
+      { numero: "03", legenda: "Foto 5", arquivo: "foto 5.jpg.jpg", alt: "Foto 5 da Rainha Patixa Teló" },
+      { numero: "04", legenda: "Foto 6", arquivo: "foto 6.jpg.jpg", alt: "Foto 6 da Rainha Patixa Teló" },
+      { numero: "05", legenda: "Foto 7", arquivo: "foto 7.jpg.jpg", alt: "Foto 7 da Rainha Patixa Teló" },
+      { numero: "06", legenda: "Foto 8", arquivo: "foto8.jpg.jpg", alt: "Foto 8 da Rainha Patixa Teló" },
+      { numero: "07", legenda: "Foto 9", arquivo: "foto 9.jpg.jpg", alt: "Foto 9 da Rainha Patixa Teló" },
+      { numero: "08", legenda: "Foto 10", arquivo: "foto10.jpg.jpg", alt: "Foto 10 da Rainha Patixa Teló" },
+      { numero: "09", legenda: "Foto 11", arquivo: "foto11.jpg.jpg", alt: "Foto 11 da Rainha Patixa Teló" },
+      { numero: "10", legenda: "Foto 12", arquivo: "foto12.jpg.jpg", alt: "Foto 12 da Rainha Patixa Teló" },
+      { numero: "11", legenda: "Foto 13", arquivo: "foto13.jpg.jpg", alt: "Foto 13 da Rainha Patixa Teló" },
+      { numero: "12", legenda: "Foto 14", arquivo: "foto14.jpg.jpg", alt: "Foto 14 da Rainha Patixa Teló" },
+      { numero: "13", legenda: "Foto 15", arquivo: "foto15.jpg.jpg", alt: "Foto 15 da Rainha Patixa Teló" },
+      { numero: "14", legenda: "Foto 16", arquivo: "foto16.jpg.jpg", alt: "Foto 16 da Rainha Patixa Teló" },
+      { numero: "15", legenda: "Foto 17", arquivo: "foto17.jpg.jpg", alt: "Foto 17 da Rainha Patixa Teló" },
+      { numero: "16", legenda: "Foto 18", arquivo: "foto18.jpg.jpg", alt: "Foto 18 da Rainha Patixa Teló" },
+      { numero: "17", legenda: "Foto 19", arquivo: "foto19.jpg.jpg", alt: "Foto 19 da Rainha Patixa Teló" },
+      { numero: "18", legenda: "Foto 20", arquivo: "foto 20.jpg.jpg", alt: "Foto 20 da Rainha Patixa Teló" },
+      { numero: "19", legenda: "Foto 21", arquivo: "foto21.jpg.jpg", alt: "Foto 21 da Rainha Patixa Teló" }
     ];
 
-    // ÁUDIOS SEM LIMITE: adicione ou remova quantos itens quiser aqui.
-    // Padrão do site: numero (01, 02...), formato (MP3, AAC...) e arquivo na mesma pasta do index.html.
     const AUDIOS = [
-      { numero: "01", formato: "MP3", arquivo: "patixa-audio-01.mp3" },
-      { numero: "02", formato: "MP3", arquivo: "patixa-audio-02.mp3" },
-      { numero: "03", formato: "AAC", arquivo: "patixa-audio-03.aac" },
-      { numero: "04", formato: "MP3", arquivo: "patixa-audio-04.mp3" },
-      { numero: "05", formato: "MP3", arquivo: "patixa-audio-05.mp3" },
-      { numero: "06", formato: "MP3", arquivo: "patixa-audio-06.mp3" },
-      { numero: "07", formato: "MP3", arquivo: "patixa-audio-07.mp3" },
-      { numero: "08", formato: "MP3", arquivo: "patixa-audio-08.mp3" }
+      { numero: "01", formato: "AAC", arquivo: "AUDIO PATIXA (1).aac" },
+      { numero: "02", formato: "MPEG", arquivo: "ÁUDIO PATIXA (1).mpeg" },
+      { numero: "03", formato: "OGG", arquivo: "AUDIO PATIXA (1).ogg" },
+      { numero: "04", formato: "AAC", arquivo: "AUDIO PATIXA (2).aac" },
+      { numero: "05", formato: "MPEG", arquivo: "ÁUDIO PATIXA (2).mpeg" },
+      { numero: "06", formato: "AAC", arquivo: "AUDIO PATIXA (3).aac" },
+      { numero: "07", formato: "MPEG", arquivo: "ÁUDIO PATIXA (3).mpeg" },
+      { numero: "08", formato: "AAC", arquivo: "AUDIO PATIXA (4).aac" },
+      { numero: "09", formato: "MPEG", arquivo: "ÁUDIO PATIXA (4).mpeg" },
+      { numero: "10", formato: "MPEG", arquivo: "ÁUDIO PATIXA (5).mpeg" },
+      { numero: "11", formato: "MPEG", arquivo: "ÁUDIO PATIXA (6).mpeg" },
+      { numero: "12", formato: "MPEG", arquivo: "ÁUDIO PATIXA (7).mpeg" },
+      { numero: "13", formato: "MPEG", arquivo: "ÁUDIO PATIXA (8).mpeg" },
+      { numero: "14", formato: "MPEG", arquivo: "ÁUDIO PATIXA (9).mpeg" },
+      { numero: "15", formato: "MPEG", arquivo: "ÁUDIO PATIXA (10).mpeg" },
+      { numero: "16", formato: "MPEG", arquivo: "ÁUDIO PATIXA (11).mpeg" },
+      { numero: "17", formato: "MPEG", arquivo: "ÁUDIO PATIXA (12).mpeg" },
+      { numero: "18", formato: "MPEG", arquivo: "ÁUDIO PATIXA (13).mpeg" },
+      { numero: "19", formato: "MPEG", arquivo: "ÁUDIO PATIXA (14).mpeg" },
+      { numero: "20", formato: "MPEG", arquivo: "ÁUDIO PATIXA (15).mpeg" },
+      { numero: "21", formato: "MPEG", arquivo: "ÁUDIO PATIXA (16).mpeg" },
+      { numero: "22", formato: "MPEG", arquivo: "ÁUDIO PATIXA (17).mpeg" },
+      { numero: "23", formato: "MPEG", arquivo: "ÁUDIO PATIXA (18).mpeg" },
+      { numero: "24", formato: "MPEG", arquivo: "ÁUDIO PATIXA (19).mpeg" },
+      { numero: "25", formato: "MPEG", arquivo: "ÁUDIO PATIXA (20).mpeg" },
+      { numero: "26", formato: "MPEG", arquivo: "ÁUDIO PATIXA (21).mpeg" },
+      { numero: "27", formato: "MPEG", arquivo: "ÁUDIO PATIXA (22).mpeg" },
+      { numero: "28", formato: "MPEG", arquivo: "ÁUDIO PATIXA (23).mpeg" },
+      { numero: "29", formato: "MPEG", arquivo: "ÁUDIO PATIXA (24).mpeg" },
+      { numero: "30", formato: "MPEG", arquivo: "ÁUDIO PATIXA (25).mpeg" },
+      { numero: "31", formato: "MPEG", arquivo: "ÁUDIO PATIXA (26).mpeg" },
+      { numero: "32", formato: "MPEG", arquivo: "ÁUDIO PATIXA (27).mpeg" },
+      { numero: "33", formato: "MPEG", arquivo: "ÁUDIO PATIXA (28).mpeg" },
+      { numero: "34", formato: "MPEG", arquivo: "ÁUDIO PATIXA (29).mpeg" },
+      { numero: "35", formato: "MPEG", arquivo: "ÁUDIO PATIXA (30).mpeg" },
+      { numero: "36", formato: "MPEG", arquivo: "ÁUDIO PATIXA (31).mpeg" },
+      { numero: "37", formato: "MPEG", arquivo: "ÁUDIO PATIXA (32).mpeg" },
+      { numero: "38", formato: "MPEG", arquivo: "ÁUDIO PATIXA (33).mpeg" },
+      { numero: "39", formato: "MPEG", arquivo: "ÁUDIO PATIXA (34).mpeg" },
+      { numero: "40", formato: "MPEG", arquivo: "ÁUDIO PATIXA (35).mpeg" },
+      { numero: "41", formato: "MPEG", arquivo: "ÁUDIO PATIXA (36).mpeg" },
+      { numero: "42", formato: "MPEG", arquivo: "ÁUDIO PATIXA (37).mpeg" },
+      { numero: "43", formato: "MPEG", arquivo: "ÁUDIO PATIXA (38).mpeg" },
+      { numero: "44", formato: "MPEG", arquivo: "ÁUDIO PATIXA (39).mpeg" },
+      { numero: "45", formato: "MPEG", arquivo: "ÁUDIO PATIXA (40).mpeg" },
+      { numero: "46", formato: "MPEG", arquivo: "ÁUDIO PATIXA (41).mpeg" },
+      { numero: "47", formato: "MPEG", arquivo: "ÁUDIO PATIXA (42).mpeg" },
+      { numero: "48", formato: "MPEG", arquivo: "ÁUDIO PATIXA (43).mpeg" },
+      { numero: "49", formato: "MPEG", arquivo: "ÁUDIO PATIXA (44).mpeg" },
+      { numero: "50", formato: "MPEG", arquivo: "ÁUDIO PATIXA (45).mpeg" },
+      { numero: "51", formato: "MPEG", arquivo: "ÁUDIO PATIXA (46).mpeg" }
     ];
 
     let playerAtual = null;
@@ -758,14 +837,14 @@
       const filtrados = AUDIOS.filter(item => {
         const numFmt = formatarNumero(item.numero).toLowerCase();
         const tituloFmt = formatarTituloAudio(item).toLowerCase();
-        const fmt = String(item.formato || "MP3").toLowerCase();
+        const fmt = String(item.formato || "AUDIO").toLowerCase();
         return numFmt.includes(termo) || tituloFmt.includes(termo) || fmt.includes(termo);
       });
 
       container.innerHTML = filtrados.map(item => {
         const numFmt = formatarNumero(item.numero);
         const tituloFmt = formatarTituloAudio(item);
-        const fmt = String(item.formato || "MP3").toUpperCase();
+        const fmt = String(item.formato || "AUDIO").toUpperCase();
         return `
           <div class="audio-card">
             <div class="audio-num">${numFmt}</div>
